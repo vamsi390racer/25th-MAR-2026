@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BAL/BAL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="EntityLayer/EntityLayer.csproj" />
+  <Project Path="PresentaionLayer/PresentaionLayer.csproj" />
+</Solution>
